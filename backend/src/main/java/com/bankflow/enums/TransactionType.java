@@ -1,0 +1,5 @@
+package com.bankflow.enums;
+
+public enum TransactionType {
+    OPENING_DEPOSIT, DEPOSIT, WITHDRAWAL, TRANSFER_IN, TRANSFER_OUT, INTEREST_CREDIT, CLOSING_WITHDRAWAL
+}
